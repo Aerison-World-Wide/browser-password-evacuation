@@ -1,0 +1,8 @@
+# Password exports must never enter version control.
+*.csv
+*.tsv
+*password*export*
+*export*password*
+exports/
+*.kdbx
+*.1pux
